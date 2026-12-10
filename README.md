@@ -9,4 +9,4 @@
 | 🏛️ [hex-chronicles](https://github.com/ai-pavel/hex-chronicles) | [live](https://hex-chronicles.gitlab.io/) | History and legend on the hexes: a collection of scenario mods for Civilization V |
 | 🎲 [sabacc-v2](https://github.com/ai-pavel/sabacc-v2) | [live](https://ai-pavel.github.io/sabacc-v2/) | Sabacc Tournament 21st Anniversary Remaster. |
 | ✈️ [tinylcy](https://github.com/ai-pavel/tinylcy) | [live](https://tinylcy.uk/) | A tiny live isometric model of London City Airport: real planes, DLR trains and weather. |
-| 🗳️ [zk-voting](https://github.com/ai-pavel/zk-voting) | n/a | Demo combining zkSNARK, FHE and MPC for anonymous, confidential on-chain voting. |
+| 🗳️ [zk-voting](https://github.com/ai-pavel/zk-voting) | [demo](https://asciinema.org/a/1272424) | Demo combining zkSNARK, FHE and MPC for anonymous, confidential on-chain voting. |
