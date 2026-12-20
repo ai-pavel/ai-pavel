@@ -6,7 +6,7 @@
 | 🛠️ [cryptobench](https://github.com/ai-pavel/cryptobench) | [live](https://ai-pavel.github.io/cryptobench/) | Local-first browser tools — everyday, dev & crypto. Nothing leaves your device. |
 | 🔐 [cryptopals](https://github.com/ai-pavel/cryptopals) | [live](https://ai-pavel.github.io/cryptopals/) | Crypto challenges solved in multiple languages, with interactive attack visualizations. |
 | 🌍 [footprints](https://github.com/ai-pavel/footprints) | [live](https://ai-pavel.github.io/footprints/) | Every country, city and flight on one map, year by year. |
-| 🏛️ [hex-chronicles](https://github.com/ai-pavel/hex-chronicles) | [live](https://hex-chronicles.gitlab.io/) | History and legend on the hexes: a collection of scenario mods for Civilization V |
+| 🏛️ [hex-chronicles](https://github.com/ai-pavel/hex-chronicles) | [live](https://hex-chronicles.gitlab.io/) | History and legend on the hexes: a collection of scenario mods for Civilization V. |
 | 💷 [payslip-analytics](https://github.com/ai-pavel/payslip-analytics) | [live](https://ai-pavel.github.io/payslip-analytics/) | UK payslips → DuckDB → reports. Nothing leaves your machine. |
 | 🎲 [sabacc-v2](https://github.com/ai-pavel/sabacc-v2) | [live](https://ai-pavel.github.io/sabacc-v2/) | Sabacc Tournament 21st Anniversary Remaster. |
 | ✈️ [tinylcy](https://github.com/ai-pavel/tinylcy) | [live](https://tinylcy.uk/) | A tiny live isometric model of London City Airport: real planes, DLR trains and weather. |
