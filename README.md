@@ -2,6 +2,7 @@
 
 | Project | Live | Description |
 |---|---|---|
+| 🪐 [1oom-web](https://github.com/ai-pavel/1oom-web) | — | 1oom in the browser: a WebAssembly port of the Master of Orion (1993) engine reimplementation. Bring your own LBX files |
 | 🛸 [chonkestrel](https://github.com/ai-pavel/chonkestrel) | [live](https://chonkestrel.gitlab.io/) | FTL with bigger ships, triple weapons, hybrid enemies and a 16-sector campaign |
 | 🛠️ [cryptobench](https://github.com/ai-pavel/cryptobench) | [live](https://ai-pavel.github.io/cryptobench/) | Local-first browser tools — everyday, dev & crypto. Nothing leaves your device |
 | 🔐 [cryptopals](https://github.com/ai-pavel/cryptopals) | [live](https://ai-pavel.github.io/cryptopals/) | Crypto challenges solved in multiple languages, with interactive attack visualizations |
