@@ -5,7 +5,7 @@
 | 🪐 [1oom-web](https://github.com/ai-pavel/1oom-web) | [live](https://ai-pavel.github.io/1oom-web/) | A WebAssembly port of the Master of Orion (1993) engine reimplementation |
 | ⚙️ [arcanum-web](https://github.com/ai-pavel/arcanum-web) | [live](https://ai-pavel.github.io/arcanum-web/) | A WebAssembly port of the Arcanum: Community Edition |
 | 🛸 [chonkestrel](https://github.com/ai-pavel/chonkestrel) | [live](https://chonkestrel.gitlab.io/) | FTL with bigger ships, triple weapons, hybrid enemies and a 16-sector campaign |
-| 🌍 [my-footprints](https://github.com/ai-pavel/my-footprints) | [live](https://ai-pavel.github.io/my-footprints/) | Every country, city and flight on one map, year by year |
 | 🏛️ [hex-chronicles](https://github.com/ai-pavel/hex-chronicles) | [live](https://hex-chronicles.gitlab.io/) | History and legend on the hexes: a collection of scenario mods for Civilization V |
+| 🌍 [my-footprints](https://github.com/ai-pavel/my-footprints) | [live](https://ai-pavel.github.io/my-footprints/) | Every country, city and flight on one map, year by year |
 | 🎲 [sabacc-v2](https://github.com/ai-pavel/sabacc-v2) | [live](https://ai-pavel.github.io/sabacc-v2/) | Sabacc Tournament 21st Anniversary Remaster |
 | ✈️ [tinylcy](https://github.com/ai-pavel/tinylcy) | [live](https://tinylcy.uk/) | A tiny live isometric model of London City Airport: real planes, DLR trains and weather |
