@@ -1,6 +1,16 @@
-## Hobby projects
+[![Portarium](https://portarium.github.io/preview.png)](https://portarium.github.io/)
 
-- 🎮 **[Bringing classic PC games to modern browsers](https://portarium.github.io)**
+### Bringing classic PC games to modern browsers.
+
+I'm porting open-source game engines to WebAssembly,
+so you can play your favorite classics directly in your browser
+using your own game files.
+
+**6 games available** · Open source · Offline support
+
+🎮 **[Play in your browser](https://portarium.github.io/)** ·
+[GitHub](https://github.com/portarium) ·
+[Web Launcher](https://github.com/portarium/web-launcher)
 
 ## Other projects
 
