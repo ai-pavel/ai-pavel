@@ -1,5 +1,7 @@
 # Hobby projects
 
+🎮 **[Browse the WebAssembly game gallery](https://ai-pavel.github.io/)**
+
 | Project | Live | Description |
 |---|---|---|
 | 🪐 [1oom-web](https://github.com/ai-pavel/1oom-web) | [live](https://ai-pavel.github.io/1oom-web/) | A WebAssembly port of the Master of Orion (1993) engine reimplementation |
