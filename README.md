@@ -12,7 +12,8 @@ using your own game files.
 [GitHub](https://github.com/portarium) ·
 [Web Launcher](https://github.com/portarium/web-launcher)
 
-## Other projects
+<details>
+<summary><strong>Other projects</strong></summary>
 
 | Project | Live | Description |
 |---|---|---|
@@ -22,3 +23,5 @@ using your own game files.
 | 🃏 [pazaak-v2](https://github.com/ai-pavel/pazaak-v2) | [live](https://ai-pavel.github.io/pazaak-v2/) | A 2005 Star Wars card game rebuilt in Swift and WebAssembly |
 | 🎲 [sabacc-v2](https://github.com/ai-pavel/sabacc-v2) | [live](https://ai-pavel.github.io/sabacc-v2/) | Sabacc Tournament 21st Anniversary Remaster |
 | ✈️ [tinylcy](https://github.com/ai-pavel/tinylcy) | [live](https://tinylcy.uk/) | A tiny live isometric model of London City Airport: real planes, DLR trains and weather |
+
+</details>
