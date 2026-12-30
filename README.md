@@ -1,6 +1,8 @@
-# Hobby projects
+## Hobby project
 
-🎮 **[Browse the WebAssembly game gallery](https://ai-pavel.github.io/)**
+🎮 **[Bringing classic PC games to modern browsers](https://portarium.github.io)**
+
+## Other projects
 
 | Project | Live | Description |
 |---|---|---|
