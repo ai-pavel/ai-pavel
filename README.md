@@ -1,6 +1,6 @@
-## Hobby project
+## Hobby projects
 
-🎮 **[Bringing classic PC games to modern browsers](https://portarium.github.io)**
+- 🎮 **[Bringing classic PC games to modern browsers](https://portarium.github.io)**
 
 ## Other projects
 
