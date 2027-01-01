@@ -17,8 +17,7 @@ Compare Bible passages and explore 673 claims from BibViz in English or Russian.
 </tr>
 </table>
 
-<details>
-<summary><strong>Other projects</strong></summary>
+## Other projects
 
 | Project | Live | Description |
 |---|---|---|
@@ -28,5 +27,3 @@ Compare Bible passages and explore 673 claims from BibViz in English or Russian.
 | 🃏 [pazaak-v2](https://github.com/ai-pavel/pazaak-v2) | [live](https://ai-pavel.github.io/pazaak-v2/) | A 2005 Star Wars card game rebuilt in Swift and WebAssembly |
 | 🎲 [sabacc-v2](https://github.com/ai-pavel/sabacc-v2) | [live](https://ai-pavel.github.io/sabacc-v2/) | Sabacc Tournament 21st Anniversary Remaster |
 | ✈️ [tinylcy](https://github.com/ai-pavel/tinylcy) | [live](https://tinylcy.uk/) | A tiny live isometric model of London City Airport: real planes, DLR trains and weather |
-
-</details>
