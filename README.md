@@ -5,13 +5,13 @@
 <td width="50%" valign="top">
 <a href="https://portarium.github.io/"><img src="https://raw.githubusercontent.com/portarium/portarium.github.io/main/preview.png" width="100%" alt="Portarium"></a><br><br>
 <strong>Portarium</strong><br>
-Play classic PC games in your browser with WebAssembly and your own game files.<br><br>
+Play classic PC games in your browser with WebAssembly and your own game files.<br>
 <a href="https://portarium.github.io/">Browse games</a> · <a href="https://github.com/portarium/portarium.github.io">Source</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://skepticviz.github.io/"><img src="https://raw.githubusercontent.com/SkepticViz/skepticviz.github.io/main/assets/github-preview.png" width="100%" alt="SkepticViz"></a><br><br>
 <strong>SkepticViz</strong><br>
-Compare Bible passages and explore 673 claims from BibViz in English or Russian.<br><br>
+Compare Bible passages and explore 673 claims from BibViz in English or Russian.<br>
 <a href="https://skepticviz.github.io/">Explore reviews</a> · <a href="https://github.com/SkepticViz/skepticviz.github.io">Source</a>
 </td>
 </tr>
