@@ -1,16 +1,21 @@
-[![Portarium](https://portarium.github.io/preview.png)](https://portarium.github.io/)
+## Featured projects
 
-### Bringing classic PC games to modern browsers.
-
-I'm porting open-source game engines to WebAssembly,
-so you can play your favorite classics directly in your browser
-using your own game files.
-
-**6 games available** · Open source · Offline support
-
-🎮 **[Play in your browser](https://portarium.github.io/)** ·
-[GitHub](https://github.com/portarium) ·
-[Web Launcher](https://github.com/portarium/web-launcher)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://portarium.github.io/"><img src="https://raw.githubusercontent.com/portarium/portarium.github.io/main/preview.png" width="100%" alt="Portarium"></a><br><br>
+<strong>Portarium</strong><br>
+Play classic PC games in your browser with WebAssembly and your own game files.<br><br>
+<a href="https://portarium.github.io/">Browse games</a> · <a href="https://github.com/portarium/portarium.github.io">Source</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://skepticviz.github.io/"><img src="https://raw.githubusercontent.com/SkepticViz/skepticviz.github.io/main/assets/github-preview.png" width="100%" alt="SkepticViz"></a><br><br>
+<strong>SkepticViz</strong><br>
+Compare Bible passages and explore 673 claims from BibViz in English or Russian.<br><br>
+<a href="https://skepticviz.github.io/">Explore reviews</a> · <a href="https://github.com/SkepticViz/skepticviz.github.io">Source</a>
+</td>
+</tr>
+</table>
 
 <details>
 <summary><strong>Other projects</strong></summary>
